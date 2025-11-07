@@ -100,3 +100,5 @@ on load:
    
 !!!warning 请勿使用 Plugman 等插件或 /reload 指令热重载
 
+对于其它注意事项，请查看：[注意事项](https://github.com/heyhey123-git/xiaojie-gui/wiki/%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
+
