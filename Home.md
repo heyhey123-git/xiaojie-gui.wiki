@@ -74,7 +74,7 @@ on load:
         open menu event-menu to {_p}
 ```
 
-若需寻求更多例子，请移步语法介绍；如果遇到与预期不相符的表现或新的功能需求, 可以提出 Issue.
+若需寻求更多例子，请移步[语法介绍](https://github.com/heyhey123-git/xiaojie-gui/wiki/%E8%AF%AD%E6%B3%95%E4%BB%8B%E7%BB%8D)；如果遇到与预期不相符的表现或新的功能需求, 可以提出 Issue.
 
 ## 用户如何使用本插件
 
