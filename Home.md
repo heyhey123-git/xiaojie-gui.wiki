@@ -103,3 +103,9 @@ on load:
 
 对于其它注意事项，请查看：[注意事项](https://github.com/heyhey123-git/xiaojie-gui/wiki/%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
 
+## 对其他开发者说的
+
+欢迎参与! 可以提出 issue 或提交拉取请求 (PR), API 可能会发生变化。要了解确切用法，请查阅 src/main/kotlin 中的源文件和 src/test/kotlin 中的单元测试.
+
+Copyright (c) 2025 heyhey123, All rights reserved. 本项目采用 AGPL-3.0 许可证。详情请见 LICENSE 文件
+
