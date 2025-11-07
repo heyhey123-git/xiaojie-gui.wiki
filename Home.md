@@ -71,6 +71,7 @@ on load:
             functionawa({_teleporter},{_server})
         map key "x" to icon clock named "&e返回菜单" for event-menu:
             close menu for {_p}
+        #> Create menu 时，若 Default Page （open menu 时如果不指定页面自动打开的页面）未设置，那么将自动插入 1 页，因此我们无须插入页面即可
         open menu event-menu to {_p}
 ```
 
