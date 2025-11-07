@@ -75,3 +75,28 @@ on load:
 ```
 
 若需寻求更多例子，请移步语法介绍；如果遇到与预期不相符的表现或新的功能需求, 可以提出 Issue.
+
+## 用户如何使用本插件
+
+### 基础概念
+
+默认本插件的用户对于 Skript 本身足够了解, 下面主要介绍本插件引入的一些基础概念:
+
+* Menu - 即菜单, 玩家可以交互, 也可以使用 `on menu open` 等语法监听(类似与 Bukkit GUI)
+* Layout - 即形状, 用字符描述菜单的形状, 通常来说是 1-6 组长度为 9 的字符串
+  * 形如 "xxxxxxxxx","xABCDEFGx","xxxxxxxxx" 就是形容了一个三行的箱子的形状
+  * Key - 即键, 其中 "x", "A" 是 Layout 的字符串中一个个单独的字母,可以被设置为不同的物品
+* MenuSession - 即会话, 当玩家打开一个 Menu 之后, 会自行创建 Session
+  * 其目的主要是针对不同玩家打开同一个 Menu 时, 事实上是不同的 Session
+  * 使用 Session 可以方便我们为某玩家更新单独的标题, 以及从获得其中 Slot 的物品
+* Icon - 即图标, 实际上就是 item. 如，map key to icon %item% 可以将一个 Key 转变为 GUI 中的物品
+* Page - 即页面, 菜单中可以有多个页面, 共享相同的 Layout
+
+### 安装方式
+
+1. 构建项目或下载一个发布版的 jar 文件
+2. 将 jar 文件复制到您服务器的 /plugins 文件夹中
+3. 启动/重启服务器
+   
+!!!warning 请勿使用 Plugman 等插件或 /reload 指令热重载
+
