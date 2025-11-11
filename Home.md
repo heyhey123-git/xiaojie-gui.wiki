@@ -91,7 +91,7 @@ on load:
   * 其目的主要是针对不同玩家打开同一个 Menu 时, 事实上是不同的 Session
   * 使用 Session 可以方便我们为某玩家更新单独的标题, 以及从获得其中 Slot 的物品
 * Icon - 即图标, 实际上就是 item. 如，map key to icon %item% 可以将一个 Key 转变为 GUI 中的物品
-* Page - 即页面, 菜单中可以有多个页面, 共享相同的 Layout
+* Page - 即页面, 菜单中可以有多个页面
 
 ### 安装方式
 
